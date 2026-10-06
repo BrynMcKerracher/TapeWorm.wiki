@@ -1,3 +1,3 @@
 # TapeWorm Wiki
 ## Links
-- [Licensing]
+- [Licensing](https://github.com/BrynMcKerracher/TapeWorm/wiki/Licensing)
