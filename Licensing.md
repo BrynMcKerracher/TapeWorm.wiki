@@ -8,7 +8,7 @@ Here is the complete list of licenses from all sources and dependencies of the T
 - [nanobench](https://github.com/martinus/nanobench) is licensed under the [MIT License](https://github.com/martinus/nanobench?tab=MIT-1-ov-file) provided by Martin Leitner-Ankerl.
 
 ## Brainfuck Programs
-TapeWorm uses brainfuck programs are used for testing and benchmarking.
+TapeWorm uses brainfuck programs for testing and benchmarking.
 
 The following brainfuck programs were developed by [Daniel B. Cristofani](https://www.brainfuck.org/) and licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/):
 - [bounce.b](https://www.brainfuck.org/bounce.b), a...particle automaton?
