@@ -10,7 +10,7 @@ Here is the complete list of licenses from all sources and dependencies of the T
 ## Brainfuck Programs
 TapeWorm uses brainfuck programs for testing and benchmarking.
 
-The following brainfuck programs were developed by [Daniel B. Cristofani](https://www.brainfuck.org/) and licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/):
+The following brainfuck programs were developed by [Daniel B. Cristofani](https://www.brainfuck.org/) and are licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/):
 - [bounce.b](https://www.brainfuck.org/bounce.b), a...particle automaton?
 - [bsort.b](https://www.brainfuck.org/bsort.b), a bubble sort program
 - [chessboard.b](https://www.brainfuck.org/chessboard.b), which prints an ASCII art chessboard from a [FEN](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation) specification.
